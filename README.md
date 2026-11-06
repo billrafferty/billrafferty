@@ -1,26 +1,38 @@
 # Hello World 👋
 
-This is my ✨ _special_ ✨ public GitHub profile README repo :godmode: 
+This is my ✨ _special_ ✨ public GitHub profile README repo :godmode:
 
-## I'm a dual-national Australian & British developer living in Sydney, with roots in London.
+## I'm a dual-national Australian & British technologist living in Sydney, with roots in London.
 
-<img src="https://github.com/billrafferty/billrafferty/blob/main/octocat-1736406647734.png?raw=true" alt="Octocatbill" width="300" height="300">
+<img src="octocat-1736406647734.png" alt="Octocat Bill" width="300" height="300">
+
+I've been building on the web for over 25 years — from Flash and CD-ROMs, through university CMS migrations and ISO 27001-certified cloud hosting in London, to today's work helping teams adopt AI agents **safely**, with real checks, tests and humans in the loop.
+
+### 🤖 What I'm doing now
+
+- 🧠 **Agentic AI delivery** — designing workflows where coding agents do the legwork and people keep the judgement. My agency sites run issue → GitHub Copilot → PR → human approval → Cloudflare deploy.
+- 🏛️ **AI governance in practice** — putting test, evidence and review processes around AI for organisations with complex or mandated governance requirements.
+- 📐 **3LDM** — contributor to a three-layer architecture methodology (Charter → Requirements → Design) that gives humans and coding agents a shared, verifiable contract to work against.
+- 🗓️ **Constraint-based scheduling** — building a scheduling engine for care workers and support staff.
+- 🛠️ Day-to-day with Claude, GitHub Copilot, Google ADK, n8n and Cloudflare Workers.
 
 ### Most Recent Tech Skills
-These are the current technologies I use most often, but I am always learning and exploring new tools and frameworks. I've been a developer for over 25 years, and have experience with a wide range of technologies. This is more a snapshot of my current tech stack, not all of the technologies I've worked with. 
 
-[![Tech Skills](https://skillicons.dev/icons?i=js,jquery,ts,html,md,css,tailwind,pnpm,astro,bun,deno,nextjs,cloudflare,workers,gcp,terraform,codepen,docker,linux,vscode,obsidian&perline=7)](https://hidden.online/linkedin)
+These are the technologies I use most often right now — a snapshot, not the full history. I'm always learning and exploring new tools and frameworks.
 
-Developing an emulation of 'Snake' within a virtual Nokia interface—built with ActionScript in Flash, then distributed as Windows and Macintosh Projectors on CD—ROM was a fascinating challenge and super interesting, but now obsolete on so many levels 👴
+[![Tech Skills](https://skillicons.dev/icons?i=ts,js,py,html,css,tailwind,md,sqlite,postgres,astro,nextjs,node,pnpm,cloudflare,workers,gcp,terraform,docker,nginx,linux,github,githubactions,vscode,obsidian&perline=8)](https://hidden.online/linkedin)
+
+Developing an emulation of 'Snake' within a virtual Nokia interface — built with ActionScript in Flash, then distributed as Windows and Macintosh Projectors on CD-ROM — was a fascinating challenge, but now obsolete on so many levels 👴
 
 ![Mona Whisper](https://github.com/images/mona-whisper.gif)
 
 - 📫 How to reach me: [Links Page](https://bill.hidden.com.au/)
-- 🌱 I’m currently learning about LM, AI, AGI, Prompting, Vectors & this latest Deus ex machina that suddenly or abruptly seems to be resolving our interactions with the digital world.
+- 💼 Open to conversations about AI solutions architecture, AI advisory and AI engineering leadership roles.
+- 🌱 Currently going deeper on LLMs, agent orchestration, evals, RAG & vectors — this latest _deus ex machina_ that seems to be abruptly resolving our interactions with the digital world.
 - 😄 Pronouns: He/Him
-- 💬 Ask me about anything work related, just don't try and sell me anything.
-- :octocat: Go build your own [https://myoctocat.com/build-your-octocat/](https://myoctocat.com/build-your-octocat/)
-- ✨ Showcase your skills on your Github readme or resumé with ease [skillicons.dev](https://skillicons.dev/)
-- 🚀 [gh-space-shooter](https://gh-space-shooter.kiyo-n-zane.com/) Visualises GitHub contribution graphs as Space Shooter!
+- 💬 Ask me about anything work related — just don't try and sell me anything.
+- :octocat: Go build your own [myoctocat.com](https://myoctocat.com/build-your-octocat/)
+- ✨ Showcase your skills on your GitHub README or résumé with ease: [skillicons.dev](https://skillicons.dev/)
+- 🚀 [gh-space-shooter](https://gh-space-shooter.kiyo-n-zane.com/) visualises GitHub contribution graphs as Space Shooter!
 
 ![My GitHub contribution graph](graph-invader.gif)
