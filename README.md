@@ -27,10 +27,10 @@ Developing an emulation of 'Snake' within a virtual Nokia interface — built wi
 ![Mona Whisper](https://github.com/images/mona-whisper.gif)
 
 - 📫 How to reach me: [Links Page](https://bill.hidden.com.au/)
-- 💼 Open to conversations about AI solutions architecture, AI advisory and AI engineering leadership roles.
-- 🌱 Currently going deeper on LLMs, agent orchestration, evals, RAG & vectors — this latest _deus ex machina_ that seems to be abruptly resolving our interactions with the digital world.
+- 💼 Open to conversations about AI solutions architecture, AI advisory and AI engineering leadership roles
+- 🌱 Currently going deeper on LLMs, agent orchestration, evals, RAG & vectors — this latest _deus ex machina_ that seems to be abruptly resolving our interactions with the digital world
 - 😄 Pronouns: He/Him
-- 💬 Ask me about anything work related — just don't try and sell me anything.
+- 💬 Ask me about anything work-related — always open to new connections and paying it forward
 - :octocat: Go build your own [myoctocat.com](https://myoctocat.com/build-your-octocat/)
 - ✨ Showcase your skills on your GitHub README or résumé with ease: [skillicons.dev](https://skillicons.dev/)
 - 🚀 [gh-space-shooter](https://gh-space-shooter.kiyo-n-zane.com/) visualises GitHub contribution graphs as Space Shooter!
