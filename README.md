@@ -1,6 +1,10 @@
 # Hello World 👋
 
 This is my ✨ _special_ ✨ public GitHub profile README repo :godmode:
+```
+gh api users/billrafferty --jq .created_at
+```
+Joined GitHub October 26, 2011.
 
 ## I'm a dual-national Australian & British technologist living in Sydney, with roots in London.
 
