@@ -24,7 +24,7 @@ I've been building on the web for over 25 years — from Flash and CD-ROMs, thro
 
 These are the technologies I use most often right now — a snapshot, not the full history. I'm always learning and exploring new tools and frameworks.
 
-[![Tech Skills](https://skillicons.dev/icons?i=ts,js,py,html,css,tailwind,md,sqlite,postgres,astro,nextjs,node,pnpm,cloudflare,workers,gcp,terraform,docker,nginx,linux,github,githubactions,vscode,obsidian&perline=8)](https://hidden.online/linkedin)
+[![Tech Skills](https://skillicons.dev/icons?i=rust,ts,js,py,html,htmx,css,tailwind,md,sqlite,postgres,astro,nextjs,vite,pnpm,bun,cloudflare,workers,gcp,terraform,docker,nginx,linux,github,githubactions,vscode,neovim,obsidian&perline=7)](https://hidden.online/linkedin)
 
 Developing an emulation of 'Snake' within a virtual Nokia interface — built with ActionScript in Flash, then distributed as Windows and Macintosh Projectors on CD-ROM — was a fascinating challenge, but now obsolete on so many levels 👴
 
